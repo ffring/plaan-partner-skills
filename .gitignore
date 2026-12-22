@@ -2,3 +2,5 @@
 partner.md
 content/
 .DS_Store
+.env
+.env.*
